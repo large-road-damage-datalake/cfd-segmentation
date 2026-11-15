@@ -4,7 +4,7 @@
     "id": "cfd-segmentation",
     "name": "CFD",
     "short_name": "cfd-seg",
-    "description": "Segmentation packaging of CrackForest Dataset (CFD), with pixel-level road crack masks for top-down pavement imagery.",
+    "description": "CrackForest Dataset (CFD) for urban road crack segmentation, captured in Beijing, China with an iPhone 5 (118 labeled pavement images plus 37 additional unannotated images distributed in the repository directory).",
     "year": 2016
   },
   "project_context": {
@@ -24,7 +24,7 @@
     "task_subtype": "semantic_segmentation"
   },
   "imaging_setup": {
-    "camera": "Road-surface inspection camera",
+    "camera": "Smartphone camera (iPhone 5)",
     "camera_viewpoint": [
       "top-down"
     ],
@@ -129,8 +129,13 @@
         "annotation_coverage": 0.7613,
         "dataset_size": "4.48 MB",
         "dataset_size_bytes": 4701245,
-        "dataset_file_count": 273
+        "dataset_file_count": 273,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 155,
+    "integrity": {
+      "images_without_annotation_file": 37
     }
   },
   "geographic_coverage": {
@@ -145,34 +150,34 @@
     "temporal_scope": "Dataset v1.0 released in 2015 and used in 2016 publication"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks released in CrackForest dataset repository",
+    "annotation_quality": "Pixel-level masks released in the CrackForest dataset repository for 118 labeled images (001-118); 37 additional images (201-208, 301-329) in the image directory do not have ground-truth masks.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },
   "authors": [
     {
       "name": "Yong Shi",
-      "affiliation": "University of Nebraska Omaha",
+      "affiliation": "School of Economics and Management, University of Nebraska Omaha, Omaha, USA",
       "role": "Dataset Creator"
     },
     {
       "name": "Limeng Cui",
-      "affiliation": "University of Chinese Academy of Sciences",
+      "affiliation": "School of Computer and Control Engineering, University of Chinese Academy of Sciences, Beijing, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Zhiquan Qi",
-      "affiliation": "Chinese Academy of Sciences",
+      "affiliation": "Research Center on Fictitious Economy and Data Science, Chinese Academy of Sciences, Beijing, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Fan Meng",
-      "affiliation": "University of Chinese Academy of Sciences",
+      "affiliation": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Zhensong Chen",
-      "affiliation": "University of Chinese Academy of Sciences",
+      "affiliation": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, China",
       "role": "Dataset Creator"
     }
   ],
@@ -184,7 +189,7 @@
     "homepage": "https://github.com/cuilimeng/CrackForest-dataset"
   },
   "citation": {
-    "bibtex": "@article{shi2016automatic,\n  title = {Automatic road crack detection using random structured forests},\n  author = {Shi, Yong and Cui, Limeng and Qi, Zhiquan and Meng, Fan and Chen, Zhensong},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {17},\n  number = {12},\n  pages = {3434--3445},\n  year = {2016},\n  url = {https://ieeexplore.ieee.org/abstract/document/7471507}\n}\n\n@inproceedings{cui2015pavement,\n  title = {Pavement Distress Detection Using Random Decision Forests},\n  author = {Cui, Limeng and Qi, Zhiquan and Chen, Zhensong and Meng, Fan and Shi, Yong},\n  booktitle = {International Conference on Data Science},\n  pages = {95--102},\n  year = {2015},\n  url = {https://link.springer.com/chapter/10.1007/978-3-319-24474-7_14}\n}"
+    "bibtex": "@article{shi2016automatic,\n  title = {Automatic road crack detection using random structured forests},\n  author = {Shi, Yong and Cui, Limeng and Qi, Zhiquan and Meng, Fan and Chen, Zhensong},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {17},\n  number = {12},\n  pages = {3434--3445},\n  year = {2016},\n  doi = {10.1109/TITS.2016.2552248},\n  url = {https://ieeexplore.ieee.org/abstract/document/7471507}\n}\n\n@inproceedings{cui2015pavement,\n  title = {Pavement Distress Detection Using Random Decision Forests},\n  author = {Cui, Limeng and Qi, Zhiquan and Chen, Zhensong and Meng, Fan and Shi, Yong},\n  booktitle = {International Conference on Data Science},\n  pages = {95--102},\n  year = {2015},\n  doi = {10.1007/978-3-319-24474-7_14},\n  url = {https://link.springer.com/chapter/10.1007/978-3-319-24474-7_14}\n}"
   },
   "tags": [
     "segmentation",

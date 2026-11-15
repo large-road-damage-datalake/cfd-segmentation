@@ -2,7 +2,7 @@
 
 ## Overview
 
-CFD is a task-specific segmentation package derived from the CrackForest dataset.
+CrackForest Dataset (CFD) is an urban road surface crack segmentation benchmark captured in Beijing, China using an iPhone 5.
 
 - Task: segmentation
 - Images: 155
@@ -11,7 +11,7 @@ CFD is a task-specific segmentation package derived from the CrackForest dataset
 - Classes: 1 (crack)
 - Annotation format: paired PNG masks
 
-This local copy includes additional source images without masks, so annotation coverage is below 100%.
+The official benchmark defines 118 labeled pavement images (`001`–`118`), while the image directory also includes 37 additional unannotated images (`201`–`208`, `301`–`329`).
 
 ## Source Dataset
 

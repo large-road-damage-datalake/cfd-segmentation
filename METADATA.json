@@ -150,7 +150,7 @@
     "temporal_scope": "Dataset v1.0 released in 2015 and used in 2016 publication"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks released in the CrackForest dataset repository for 118 labeled images (001-118); 37 additional images (201-208, 301-329) in the image directory do not have ground-truth masks.",
+    "annotation_quality": "Pixel-level masks released in the CrackForest dataset repository for 118 labeled images; 37 additional images in the image directory do not have ground-truth masks.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },

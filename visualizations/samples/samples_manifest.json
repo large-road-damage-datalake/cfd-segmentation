@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\082.jpg",
+      "source": "082.jpg",
       "classes": [
         "crack"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\015.jpg",
+      "source": "015.jpg",
       "classes": [
         "crack"
       ],
@@ -54,7 +54,7 @@
     },
     {
       "file": "sample_03_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\036.jpg",
+      "source": "036.jpg",
       "classes": [
         "crack"
       ],
@@ -80,7 +80,7 @@
     },
     {
       "file": "sample_04_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\106.jpg",
+      "source": "106.jpg",
       "classes": [
         "crack"
       ],
@@ -106,7 +106,7 @@
     },
     {
       "file": "sample_05_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\046.jpg",
+      "source": "046.jpg",
       "classes": [
         "crack"
       ],
@@ -132,7 +132,7 @@
     },
     {
       "file": "sample_06_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\047.jpg",
+      "source": "047.jpg",
       "classes": [
         "crack"
       ],
@@ -158,7 +158,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\105.jpg",
+      "source": "105.jpg",
       "classes": [
         "crack"
       ],
@@ -184,7 +184,7 @@
     },
     {
       "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\035.jpg",
+      "source": "035.jpg",
       "classes": [
         "crack"
       ],
@@ -210,7 +210,7 @@
     },
     {
       "file": "sample_09_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\097.jpg",
+      "source": "097.jpg",
       "classes": [
         "crack"
       ],
@@ -236,7 +236,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/CFD/images\\003.jpg",
+      "source": "003.jpg",
       "classes": [
         "crack"
       ],
